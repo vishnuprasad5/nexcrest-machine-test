@@ -1,7 +1,7 @@
 from enum import StrEnum
 from typing import Annotated
 
-from pydantic import AfterValidator, BaseModel, Field
+from pydantic import AfterValidator, BaseModel, ConfigDict, Field, model_validator
 
 
 class DeviceType(StrEnum):
@@ -36,9 +36,20 @@ class CreateTicketRequest(ComplaintRequest):
 
 
 class AssignTicketRequest(BaseModel):
-    assigned_to: Annotated[int, Field(gt=0)]
+    model_config = ConfigDict(json_schema_extra={"examples": [{"staff_username": "staff1"}]})
+
+    assigned_to: Annotated[int, Field(gt=0, description="Staff ID from GET /staff")] | None = None
+    staff_username: NonBlankText | None = Field(default=None, description="Staff username from GET /staff")
+
+    @model_validator(mode="after")
+    def require_one_staff_identifier(self):
+        if (self.assigned_to is None) == (self.staff_username is None):
+            raise ValueError("Provide exactly one of assigned_to or staff_username.")
+        return self
 
 
 class UpdateTicketStatusRequest(BaseModel):
-    status: TicketStatus
+    model_config = ConfigDict(json_schema_extra={"examples": [{}]})
+
+    status: TicketStatus | None = None
     resolution_note: NonBlankText | None = None

@@ -1,47 +1,37 @@
-import tempfile
-import unittest
-from pathlib import Path
-from unittest.mock import patch
-
 from fastapi.testclient import TestClient
 
-from src.config import settings
-from src.db import connect
+from api_case import ApiTestCase
 from src.main import app
-from src.security import hash_password
 
 
-class TicketApiTest(unittest.TestCase):
-    def setUp(self):
-        folder = self.enterContext(tempfile.TemporaryDirectory())
-        self.enterContext(patch.object(settings, "database_path", Path(folder) / "test.sqlite3"))
-        self.client = self.enterContext(TestClient(app))
-        password_hash = hash_password("test-password")
-        with connect() as db:
-            db.executemany(
-                "INSERT INTO users (id, username, password_hash, role) VALUES (?, ?, ?, ?)",
-                [
-                    (1, "admin", password_hash, "admin"),
-                    (2, "staff1", password_hash, "staff"),
-                    (3, "staff2", password_hash, "staff"),
-                ],
+class TicketApiTests(ApiTestCase):
+    def test_combined_filters_keep_staff_scope(self):
+        def create_assigned(complaint, staff_id):
+            response = self.create_ticket(complaint)
+            self.assertEqual(response.status_code, 201, response.text)
+            ticket_id = response.json()["id"]
+            assigned = self.client.patch(
+                f"/tickets/{ticket_id}/assign", headers=self.admin, json={"assigned_to": staff_id},
             )
-        self.admin = self.login("admin")
-        self.staff1 = self.login("staff1")
-        self.staff2 = self.login("staff2")
+            self.assertEqual(assigned.status_code, 200, assigned.text)
+            return ticket_id
 
-    def login(self, username):
-        response = self.client.post(
-            "/auth/token", data={"username": username, "password": "test-password"}
+        mine = create_assigned("My printer is offline.", 2)
+        another_staff = create_assigned("My printer has a paper jam.", 3)
+        create_assigned("My laptop is slow.", 2)
+        in_progress = create_assigned("My printer shows streaks.", 2)
+        update = self.client.patch(
+            f"/tickets/{in_progress}/status?status=in_progress", headers=self.staff1,
         )
-        self.assertEqual(response.status_code, 200, response.text)
-        return {"Authorization": f"Bearer {response.json()['access_token']}"}
+        self.assertEqual(update.status_code, 200, update.text)
 
-    def create_ticket(self, complaint="  My printer is offline  ", headers=None):
-        return self.client.post(
-            "/tickets", headers=self.admin if headers is None else headers,
-            json={"customer_name": "Alex", "customer_phone": "0123456", "complaint": complaint},
-        )
+        url = "/tickets?status=open&device_type=printer"
+        admin_results = self.client.get(url, headers=self.admin)
+        staff_results = self.client.get(url, headers=self.staff1)
+        self.assertEqual(admin_results.status_code, 200, admin_results.text)
+        self.assertEqual(staff_results.status_code, 200, staff_results.text)
+        self.assertEqual({ticket["id"] for ticket in admin_results.json()}, {mine, another_staff})
+        self.assertEqual([ticket["id"] for ticket in staff_results.json()], [mine])
 
     def test_ticket_workflow_and_role_restrictions(self):
         self.assertEqual(self.client.get("/tickets").status_code, 401)
@@ -96,7 +86,12 @@ class TicketApiTest(unittest.TestCase):
                 self.assertEqual(self.create_ticket(complaint).status_code, 422)
         self.assertEqual(self.client.get("/tickets", headers=self.admin).json(), [])
         self.assertEqual(self.client.get("/tickets?device_type=tablet", headers=self.admin).status_code, 422)
+        self.assertEqual(self.client.get("/tickets?status=invalid", headers=self.admin).status_code, 422)
         self.assertEqual(self.client.get("/tickets/999", headers=self.admin).status_code, 404)
+        invalid_contact = self.client.post(
+            "/tickets", headers=self.admin, json={"customer_name": "Alex", "complaint": "Printer offline."},
+        )
+        self.assertEqual(invalid_contact.status_code, 422)
 
         for complaint, device, priority in (
             ("My HP printer has a paper jam light, urgent for office", "printer", "high"),

@@ -13,6 +13,12 @@ def find_by_id(db, user_id):
     return db.execute("SELECT * FROM users WHERE id = ?", (user_id,)).fetchone()
 
 
+def list_staff(db):
+    return db.execute(
+        "SELECT id, username FROM users WHERE role = 'staff' ORDER BY username"
+    ).fetchall()
+
+
 def create_session(db, user_id):
     token = secrets.token_urlsafe(32)
     now = int(time.time())

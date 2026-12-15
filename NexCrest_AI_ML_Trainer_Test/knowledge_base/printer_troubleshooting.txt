@@ -1,0 +1,16 @@
+PRINTER AND SCANNER TROUBLESHOOTING GUIDE
+
+Paper jam light on but no paper inside
+Switch off the printer and unplug it. Open all access doors and the rear panel, and check for small torn pieces of paper using a torch. Check that the paper guide is not pushed too tightly. If the jam light stays on with no paper anywhere, the paper sensor flag is stuck or broken; clean the sensor and check that the flag moves freely. Replace the sensor if it does not reset.
+
+Faded or blank prints
+Run the printer's head cleaning utility two or three times. For ink tank printers, check that the ink level is above the minimum line and there is no air in the tubes. For laser printers, remove the toner cartridge and shake it gently side to side. Blank pages after head cleaning indicate a blocked or damaged print head.
+
+Printer offline or not detected
+Restart the printer and the computer. For USB printers, try another USB port and cable. For Wi-Fi printers, make sure the printer and computer are on the same network and print a network configuration page to check the IP address. Reinstall the printer driver if the device still shows offline.
+
+Lines or streaks on prints
+Vertical lines on laser prints usually mean a scratched drum unit. Horizontal streaks on inkjet prints usually mean clogged nozzles; run a nozzle check and head cleaning. Clean the scanner glass if lines appear only on copies and not on prints from the computer.
+
+Scanner not working
+Check that the scanner lock switch is in the unlocked position. Restart the scanning software and reinstall the scanner driver. If the scanner lamp does not light up, the lamp or scanner board needs repair.

@@ -1,0 +1,16 @@
+LAPTOP TROUBLESHOOTING GUIDE
+
+Laptop not booting
+Disconnect all external devices. Remove the charger and battery (if removable), then press the power button for 30 seconds to drain residual power. Reconnect only the charger and try again. If the power LED turns on but the screen stays black, connect an external monitor. If the external monitor works, the laptop display or display cable is faulty. If nothing shows, reseat the RAM.
+
+Laptop running very slow
+Check Task Manager for high CPU, memory or disk usage. A disk usage constantly at 100 percent usually means an old hard disk; upgrading to an SSD gives the biggest improvement. Remove startup programs and run a malware scan. If RAM usage is above 85 percent during normal use, recommend a RAM upgrade.
+
+Overheating and sudden shutdown
+Sudden shutdown under load is usually caused by overheating. Clean the fan and air vents with compressed air. Replace the thermal paste on the CPU if the laptop is more than two years old. Check whether the fan spins at startup; a fan that does not spin must be replaced.
+
+Keyboard keys not working
+If only a few keys fail, check for liquid spill or dust under the keys. Test with an on-screen keyboard and an external USB keyboard. If the external keyboard works, the internal keyboard or its ribbon cable is faulty and must be replaced.
+
+Blue screen errors
+Note the stop code shown on the blue screen. Recently installed drivers or Windows updates are the most common cause; roll them back in safe mode. Run a memory diagnostic and a disk check. Repeated blue screens with different stop codes usually indicate faulty RAM.

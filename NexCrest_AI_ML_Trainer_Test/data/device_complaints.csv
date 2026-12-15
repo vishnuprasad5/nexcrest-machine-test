@@ -1,0 +1,91 @@
+ticket_id,complaint,device_type
+T001,My phone screen stays black although it vibrates.,mobile
+T002,My laptop takes five minutes to reach the desktop.,laptop
+T003,My printer says paper jam but I cannot see any paper.,printer
+T004,The smartphone will not turn on after charging.,mobile
+T005,The notebook keyboard has three keys that do not work.,laptop
+T006,The inkjet prints blank sheets.,printer
+T007,My mobile touch screen ignores taps on the left side.,mobile
+T008,My laptop fan is loud and the machine shuts down.,laptop
+T009,Our office printer keeps showing offline.,printer
+T010,The phone heats up while using the camera.,mobile
+T011,The portable computer shows a blue screen on startup.,laptop
+T012,The laser printer leaves vertical black lines on every page.,printer
+T013,My handset fell into water and now will not start.,mobile
+T014,My notebook battery says plugged in but not charging.,laptop
+T015,My printer scanner does not light up.,printer
+T016,The SIM card is not detected in my phone.,mobile
+T017,The laptop display is black but an external monitor works.,laptop
+T018,The printer cannot connect to the office Wi Fi.,printer
+T019,Calls keep dropping on my smartphone.,mobile
+T020,My laptop RAM usage stays above ninety percent.,laptop
+T021,My ink tank printer produces faded colour pages.,printer
+T022,The mobile battery drops from full to empty in two hours.,mobile
+T023,The notebook touchpad clicks by itself.,laptop
+T024,The printer feeds several sheets at once.,printer
+T025,My phone charging port feels loose.,mobile
+T026,My laptop disk usage stays at one hundred percent.,laptop
+T027,Our laser printer says the toner cartridge is missing.,printer
+T028,The back of my handset is bulging.,mobile
+T029,The laptop will not boot after a Windows update.,laptop
+T030,The printer makes copies with a dark stripe.,printer
+T031,The phone speaker is silent during calls.,mobile
+T032,My notebook charger has the wrong wattage warning.,laptop
+T033,My inkjet nozzle check has missing lines.,printer
+T034,My mobile microphone does not record my voice.,mobile
+T035,The laptop hinge is broken and the lid will not close.,laptop
+T036,The printer paper tray is not detected.,printer
+T037,The smartphone camera shows a black preview.,mobile
+T038,My notebook screen flickers when I move the lid.,laptop
+T039,The printer stops halfway through a print job.,printer
+T040,My phone restarts whenever I open an app.,mobile
+T041,The laptop shuts off as soon as the charger is unplugged.,laptop
+T042,My laser printer smears toner across the paper.,printer
+T043,The handset power button is stuck.,mobile
+T044,The built in laptop keyboard stopped after a liquid spill.,laptop
+T045,The printer cannot be found through its USB cable.,printer
+T046,My Android phone cannot connect to mobile data.,mobile
+T047,My notebook gets hot when compiling code.,laptop
+T048,The scanner on our printer refuses to scan documents.,printer
+T049,The phone only charges when I hold the cable at an angle.,mobile
+T050,The laptop has no sound from its built in speakers.,laptop
+T051,My inkjet head cleaning did not restore the print.,printer
+T052,My smartphone display has a green vertical line.,mobile
+T053,My notebook webcam is not detected in meetings.,laptop
+T054,The printer displays an empty ink warning after refill.,printer
+T055,The phone fingerprint unlock stopped responding.,mobile
+T056,The laptop USB ports do not detect a mouse.,laptop
+T057,The laser printer drum needs inspection.,printer
+T058,My mobile has no network even with a working SIM.,mobile
+T059,The notebook SSD is missing from the boot menu.,laptop
+T060,The printer leaves horizontal streaks on photos.,printer
+T061,The handset earpiece sounds very quiet.,mobile
+T062,My laptop freezes when several browser tabs are open.,laptop
+T063,My printer produces duplicate ghost images on pages.,printer
+T064,My phone battery drains overnight in standby.,mobile
+T065,The notebook power light is on but nothing appears.,laptop
+T066,The printer queue stays paused for all documents.,printer
+T067,The smartphone touch stopped after an update.,mobile
+T068,My laptop battery report shows very low capacity.,laptop
+T069,Our printer pulls paper at an angle.,printer
+T070,The mobile screen is cracked and flickering.,mobile
+T071,The laptop fan never spins when I start it.,laptop
+T072,The inkjet carriage does not move when switched on.,printer
+T073,My phone volume buttons do not work.,mobile
+T074,My notebook has a memory error during boot.,laptop
+T075,The printer scanner lid does not close properly.,printer
+T076,The handset cannot send text messages.,mobile
+T077,The laptop trackpad is lifting out of its case.,laptop
+T078,My network printer has the wrong IP address.,printer
+T079,My smartphone freezes on its startup logo.,mobile
+T080,The notebook cannot wake from sleep.,laptop
+T081,The printer rollers slip without picking up sheets.,printer
+T082,The phone flashlight does not switch on.,mobile
+T083,My laptop needs a RAM upgrade for development work.,laptop
+T084,The laser printer only outputs completely black pages.,printer
+T085,My mobile will not recognise headphones.,mobile
+T086,The laptop BIOS update failed during a restart.,laptop
+T087,My printer prints text with missing characters.,printer
+T088,The phone proximity sensor leaves the screen on during calls.,mobile
+T089,My notebook is slow when opening large spreadsheets.,laptop
+T090,The printer driver disappeared after a computer update.,printer

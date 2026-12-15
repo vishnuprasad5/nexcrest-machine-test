@@ -1,0 +1,8 @@
+.venv/
+.venv-ml/
+.ipynb_checkpoints/
+__pycache__/
+.env
+*.sqlite3
+.uv-cache/
+ticket-app/.local/

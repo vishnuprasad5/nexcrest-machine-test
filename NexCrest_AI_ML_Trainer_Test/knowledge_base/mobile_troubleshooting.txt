@@ -1,0 +1,16 @@
+MOBILE PHONE TROUBLESHOOTING GUIDE
+
+Phone not turning on
+If the phone does not turn on, first connect it to a known working charger for at least 20 minutes. Then press and hold the power button for 30 seconds to force a restart. If the screen stays black but the phone vibrates or makes sound, the display is likely damaged and needs a display check. If there is no sign of life at all, test the battery and charging port.
+
+Touch screen not responding
+Remove any screen guard and clean the screen with a dry cloth. Restart the phone. If only part of the screen does not respond, the touch digitizer is likely damaged and the display assembly must be replaced. If touch fails after a software update, boot into safe mode to check whether a third-party app is causing the issue.
+
+Phone overheating
+Close background apps and remove the back cover while charging. Check whether the phone heats only while charging; if so, test with the original charger and cable. Overheating with a swollen back panel indicates a swollen battery. Stop using the phone and replace the battery immediately, as a swollen battery is a fire risk.
+
+Water damage
+Switch the phone off immediately and do not charge it. Remove the SIM tray and back cover if possible. Do not use a hair dryer. Open the device, clean the board with isopropyl alcohol and dry it before testing. Water damage is not covered under warranty.
+
+No network or SIM not detected
+Remove and reinsert the SIM card. Test the SIM in another phone. Reset network settings. If the SIM works in another phone but not in this one, the SIM tray connector or network IC needs inspection.

@@ -1,0 +1,13 @@
+BATTERY AND CHARGING GUIDE (MOBILES AND LAPTOPS)
+
+Device not charging
+Test with a known working charger and cable of the correct wattage. Clean the charging port with a soft brush; lint inside the port is the most common cause of loose charging. If the charging icon appears and disappears when the cable is moved, the charging port is loose and needs replacement.
+
+Battery draining fast
+Check battery usage in settings to find the app using the most power. Reduce screen brightness and turn off background location. On phones, if battery health is below 80 percent, recommend battery replacement. On laptops, run the battery report to compare design capacity with full charge capacity; below 60 percent capacity means the battery should be replaced.
+
+Swollen battery
+A swollen battery pushes the back panel, screen or trackpad outward. Do not charge the device and do not press the battery. Remove and replace it immediately and dispose of the old battery safely. Swollen batteries are a fire risk.
+
+Laptop shows plugged in, not charging
+Check that the charger wattage matches the laptop requirement. Update the BIOS and battery driver. Remove the battery driver in Device Manager and restart to reinstall it. If the issue continues, the battery or the charging circuit on the motherboard is faulty.
